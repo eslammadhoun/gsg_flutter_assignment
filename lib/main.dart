@@ -2,7 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:gsg_flutter/home.dart';
 
 void main() {
-  runApp(MaterialApp(debugShowCheckedModeBanner: false, home: Home()));
+  runApp(
+    MaterialApp(
+      theme: ThemeData(scaffoldBackgroundColor: Colors.white),
+      debugShowCheckedModeBanner: false,
+      home: Home(),
+    ),
+  );
 }
 
 // Built-in widgets
